@@ -1,0 +1,5 @@
+{
+  "name": "| AI - LÂN NGUYỄN | TẠO VIDEO TỪ VIDEO",
+  "description": "Một ứng dụng để phân tích các video tham khảo và tạo các tập lệnh JSON có cấu trúc để tạo video AI với VEO 3. Nó hỗ trợ hội thoại bằng tiếng Anh hoặc tiếng Việt và đảm bảo tính nhất quán của nhân vật qua nhiều phân đoạn video 8 giây.",
+  "requestFramePermissions": []
+}
